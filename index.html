@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AlseinStore - Jual Akun Game</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #eef2ff;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    background: #1e3a8a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: #1e3a8a;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FILTER */
+.filter {
+    text-align: center;
+    padding: 20px;
+}
+
+.filter button {
+    margin: 5px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #c7d2fe;
+    cursor: pointer;
+}
+
+.filter button:hover {
+    background: #6366f1;
+    color: white;
+}
+
+/* STOCK */
+.section {
+    padding: 30px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+.stock-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* BADGE */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+/* BODY */
+.card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.price {
+    color: #2563eb;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* BUTTON */
+.btn {
+    background: #1e3a8a;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* TESTIMONI */
+.testimoni {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.testi-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.testi-card:hover {
+    transform: scale(1.03);
+}
+
+/* FOOTER */
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>AlseinStore</h2>
+    <div>
+        <a href="#stok">Stok</a>
+        <a href="#testimoni">Testimoni</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Jual Akun Game Murah & Aman</h1>
+    <p>Trusted Store • Fast Respon • Banyak Pilihan</p>
+    <button onclick="location.href='#stok'">Lihat Stok</button>
+</div>
+
+<!-- FILTER -->
+<div class="filter">
+    <button onclick="filterGame('all')">Semua</button>
+    <button onclick="filterGame('murah')">Murah</button>
+    <button onclick="filterGame('sultan')">Sultan</button>
+    <button onclick="filterGame('rare')">Rare</button>
+</div>
+
+<!-- STOK -->
+<div class="section" id="stok">
+    <h2 class="title">🔥 Stok Akun</h2>
+
+    <div class="stock-list" id="gameList">
+
+        <div class="card murah">
+            <img src="stok1.jpeg">
+            <div class="card-body">
+                <h3>ML Murah</h3>
+                <p>Rank Epic • Skin Lumayan</p>
+                <p class="price">Rp50.000</p>
+                <a href="https://wa.me/6285177894624?text=Min%20mau%20beli%20akun%20ML" class="btn">Beli</a>
+            </div>
+        </div>
+
+        <div class="card sultan">
+            <span class="badge">SULTAN</span>
+            <img src="stook2.jpeg">
+            <div class="card-body">
+                <h3>ML Sultan</h3>
+                <p>Skin Banyak • Mythic</p>
+                <p class="price">Rp300.000</p>
+                <a href="https://wa.me/6285177894624?text=Min%20mau%20beli%20akun%20Sultan" class="btn">Beli</a>
+            </div>
+        </div>
+
+        <div class="card rare">
+            <span class="badge">RARE</span>
+            <img src="terjual.jpeg">
+            <div class="card-body">
+                <h3>FF Rare</h3>
+                <p>Bundle Langka</p>
+                <p class="price">Rp200.000</p>
+                <a href="https://wa.me/6285177894624?text=Min%20mau%20beli%20akun%20FF" class="btn">Beli</a>
+            </div>
+        </div>
+
+        <div class="card murah">
+            <span class="badge">TERJUAL</span>
+            <img src="terjual">
+            <div class="card-body">
+                <h3>Genshin</h3>
+                <p>AR50</p>
+                <p class="price">Rp150.000</p>
+                <a class="btn" style="background: gray;">Sold</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- TESTIMONI -->
+<div class="section" id="testimoni">
+    <h2 class="title">💬 Testimoni</h2>
+
+    <div class="testi-card">
+    <img src="testimoni1.jpeg" style="width:30%; border-radius:10px; margin-bottom:10px;">
+    <h4>Rizky</h4>
+    <p>“Aman banget, akun sesuai!”</p>
+</div>
+
+<div class="testi-card">
+    <img src="testimoni2.jpeg" style="width:30%; border-radius:10px; margin-bottom:10px;">
+    <h4>Andi</h4>
+    <p>“Fast respon & trusted 🔥”</p>
+</div>
+
+<div class="testi-card">
+    <img src="testimoni3.jpeg" style="width:30%; border-radius:10px; margin-bottom:10px;">
+    <h4>Dimas</h4>
+    <p>“Udah beli 2x, selalu aman”</p>
+</div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 AlseinStore</p>
+    <p>WhatsApp: 081234567890</p>
+</footer>
+
+<!-- SCRIPT FILTER -->
+<script>
+function filterGame(category) {
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        if (category === "all") {
+            card.style.display = "block";
+        } else {
+            if (card.classList.contains(category)) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+        }
+    });
+    <a href="+621234567890" class="btn">
+    Contact WhatsApp
+</a>
+}
+</script>
+
+</body>
+</html>
